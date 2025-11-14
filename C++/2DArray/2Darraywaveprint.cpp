@@ -1,0 +1,34 @@
+#include<iostream>
+using namespace std;
+//program to print all the elements in wave format
+void wave(int arr[][4],int row,int col)
+{
+    for ( int j = 0; j<col; j++ )
+    {
+        if( j%2 == 0 )
+        {
+            for ( int i=0; i<row; i++ )
+            {
+                cout <<arr[i][j]<< " ";
+            }
+
+        }
+        else
+        {
+            for ( int i=row-1; i>=0; i-- )
+            {
+                cout <<arr[i][j]<< " ";
+            }
+
+        }
+        cout << endl;
+
+    }
+
+}int main()
+{
+    int arr[3][4]= {1,2,3,4,5,6,7,8,9,10,11,12};
+//calling wave function to print all the values in wave format
+    wave(arr,3,4);
+    return 0;
+}
